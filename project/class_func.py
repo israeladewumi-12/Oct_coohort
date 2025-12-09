@@ -2840,18 +2840,24 @@ setC = { 3, 4}
 # with open("user.json", "w") as f:
 #     json.dump(data, f)
 # import  os
-
-# DateTime
-# import datetime 
 # import re
+# DateTime
+# import datetime  as dt
 
+# time = dt.datetime.today()
+
+# formatted_time = time.strftime('%Y/%m/%d  %I/%M/%S')
+# print(time,    formatted_time)
+# iso = time.isoformat()
+# print(time)
+# print(iso)
 # time = dt.datetime.now()
 # print(time.strftime('%I:%M %p'))
 # user_date = '3/12/2025'
 # d_t = dt.datetime.strptime(user_date, '%d/%m/%Y')
 # print(d_t)
-# ow = datetime.datetime.now()
-# alarm_time = datetime.datetime(2025, 12, 3, 14, 30, 0)
+# ow = dt.datetime.now()
+# alarm_time = dt.datetime(2025, 12, 9, 11, 10, 0)
 # print(ow, alarm_time)
 
 # Code	Meaning	Example
@@ -2862,3 +2868,26 @@ setC = { 3, 4}
 # %M	Minute (00–59)	07
 # %S	Seconds	59
 # import re
+
+# regex
+
+import re
+
+# password = r'\d{8}'
+# pas = input('Enter password: ')
+# find = re.match(password, pas)
+# if find:
+#     print('Valid password')
+# else:
+#     print(ValueError, ' password be  atleast digits')
+# israel12ade@gmail.com
+
+def email_auntenticator():
+    auntentic_email = r'^[\w\.\-\_]+\@+[\w]+\.+[\w]+$'
+    email = input('Enter mail: ')
+    matc = re.match(auntentic_email, email)
+    if matc:
+        print('Valid email address')
+    else:
+        print('email not vALID')
+email_auntenticator()
